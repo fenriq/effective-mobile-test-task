@@ -11,7 +11,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send_response(404)
             self.end_headers()
 
-if _name_ == '_main_':
+if __name__ == '__main__':
     server = HTTPServer(('0.0.0.0', 8080), Handler)
     server.serve_forever()
 
